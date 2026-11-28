@@ -1,0 +1,103 @@
+.home-container {
+  background-color: var(--bg-card);
+  padding: 1rem 2rem;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: left;
+  box-shadow: 0 4px 20px rgba(42, 157, 143, 0.08);
+  border: 1px solid var(--pastel-mint-border);
+  text-align: left;
+  padding: 100px;
+
+}
+
+.hospital-logo {
+  width: 50px;
+  margin-right: 10px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.welcome-btn {
+  padding: 10px 20px;
+  margin: 10px;
+}
+
+.counter {
+  font-weight: bold;
+}
+
+.message {
+  margin: 15px;
+  color: green;
+}
+
+.menu-container {
+  display: flex;
+  justify-content: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.home-container > button {
+  align-self: center;
+  width: 100%;
+  margin-top: 0.6rem;
+  padding: 0.85rem;
+  background: linear-gradient(135deg, #38bdf8 0%, var(--accent-teal) 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(42, 157, 143, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.home-container > button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(42, 157, 143, 0.35);
+}
+
+.home-container > button:active {
+  transform: translateY(0);
+}
+
+
+.menu-container > button {
+  display: inline-block;
+  text-decoration: none;
+  border: none;
+  color: var(--accent-teal);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.85rem 0.75rem;
+  background-color: var(--pastel-sky);
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(42, 157, 143, 0.25);
+  transition: transform 0.12s ease, box-shadow 0.2s ease;
+}
+
+.menu_container > button:hover {
+  background-color: var(--pastel-mint);
+  color: var(--text-main);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(42, 157, 143, 0.35);
+}
+
+.menu-container > button:active {
+  transform: translateY(0);
+}
+
+/* Adaptación para pantallas pequeñas */
+  .home-container {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.25rem;
+  }
