@@ -1,0 +1,43 @@
+<div class="home-container">
+
+  <!-- Logo -->
+
+  <h1><img src="https://images.vexels.com/media/users/3/144204/isolated/preview/f6d082b22c3fbdc5d2927ff1c7cd57d4-icono-de-edificio-de-hospital.png" class="hospital-logo">Gestion de hospital</h1>
+
+  <p class="subtitle">
+    Gestión de información de enfermeros del hospital
+  </p>
+
+  <!-- Botón interactivo -->
+  <button class="welcome-btn" (click)="incrementVisits()">
+    Registrar entrada
+  </button>
+
+  <p class="counter">
+    Entradas: {{ visits }}
+  </p>
+
+  <!-- Uso de @if -->
+  @if (visits > 0) {
+    <div class="message">
+      Bienvenido al administrador del hospital!
+    </div>
+  }
+
+  <hr>
+
+  <h2>Menús de navegación</h2>
+
+  <!-- Uso de @for -->
+  <div class="menu-container">
+
+    @for (option of menuOptions; track option.route) {
+        <button [routerLink]="option.route">
+          {{ option.title }}
+        </button>
+    }
+
+  </div>
+
+</div>
+
