@@ -1,0 +1,42 @@
+<section class="search-card">
+  <a class="back-btn" routerLink="/">← Volver a Home</a>
+
+  <h2>Búsqueda de Enfermeros</h2>
+
+  <div class="avatar">
+  <img src="https://cdn-icons-png.flaticon.com/512/3774/3774299.png" alt="Enfermero" />
+</div>
+
+  <label for="searchInput">Primer nombre:</label>
+  <div class="search-row">
+    <input
+      id="searchInput"
+      #searchInput
+      type="text"
+      placeholder="Ej. Ana"
+      (keyup.enter)="onSearch(searchInput.value)"
+    />
+
+    <button type="button" class="search-btn" aria-label="Buscar" (click)="onSearch(searchInput.value)">
+      <img src="https://cdn-icons-png.flaticon.com/512/4715/4715177.png" alt="Buscar" />
+    </button>
+  </div>
+
+  @if (filteredNurses.length > 0) {
+    <ul class="results">
+      @for (nurse of filteredNurses; track nurse.id) {
+        <li class="nurse">
+          <span class="nurse-name">{{ nurse.name }}</span>
+          <span>
+            <span class="badge">{{ nurse.department }}</span>
+            <span class="badge">{{ nurse.shift }}</span>
+          </span>
+        </li>
+      }
+    </ul>
+  } @else if (searchText.trim() !== '') {
+    <p class="info">No se ha encontrado ningún enfermero con ese nombre.</p>
+  } @else {
+    <p class="info">Escribe un nombre y pulsa la lupa para buscar.</p>
+  }
+</section>
