@@ -1,0 +1,19 @@
+<section class="list-card">
+  <a class="back-btn" routerLink="/">← Volver a Home</a>
+
+  <h2>Listado de Enfermeros</h2>
+
+  <div class="avatar">
+    <img src="https://static.vecteezy.com/system/resources/previews/031/718/397/non_2x/man-nurse-holding-clipboard-healthcare-workers-concept-free-png.png" alt="Enfermero" />
+  </div>
+
+  <ul class="results">
+    @for (nurse of nurses; track nurse.id) {
+      <li class="nurse" (click)="selectNurse(nurse.name)">{{ nurse.name }}</li>
+    }
+  </ul>
+
+  @if (buttonNurseMessage) {
+    <p class="info">{{ buttonNurseMessage }}</p>
+  }
+</section>
