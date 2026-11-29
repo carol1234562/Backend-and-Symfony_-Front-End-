@@ -1,0 +1,131 @@
+.search-card {
+  --verde: #2a9d8f;
+  --borde: #b8ecdc;
+  --fondo: #f6fbf9;
+  --menta: #d1f7e3;
+  --texto: #17353a;
+
+  box-sizing: border-box;
+  max-width: 360px;
+  margin: 40px auto;
+  padding: 32px;
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(42, 157, 143, 0.12);
+}
+
+.back-btn {
+  display: inline-block;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  color: #1b9a7a;
+  text-decoration: none;
+  background: var(--menta);
+  border-radius: 8px;
+}
+
+h2 {
+  margin: 20px 0 16px;
+  text-align: center;
+  font-size: 1.3rem;
+  color: var(--texto);
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 24px;
+  background: #d9f3f5;
+  border: 2px solid var(--borde);
+  border-radius: 50%;
+}
+
+.avatar img {
+  width: 60px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+  color: var(--texto);
+}
+
+.search-row {
+  display: flex;
+  gap: 10px;
+}
+
+input,
+.nurse {
+  background: var(--fondo);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  padding: 0 14px;
+}
+
+input:focus {
+  outline: 2px solid var(--verde);
+}
+
+.search-btn {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.search-btn img {
+  width: 40px;
+}
+
+.results {
+  display: grid;
+  gap: 10px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nurse {
+  display: grid;
+  gap: 8px;
+  padding: 14px 16px;
+}
+
+.nurse-name {
+  font-weight: 600;
+  color: var(--texto);
+}
+
+.badge {
+  margin-right: 8px;
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  color: #1b7f74;
+  background: var(--menta);
+  border-radius: 999px;
+}
+
+.info {
+  margin: 24px 0 0;
+  padding: 14px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #2f6b5c;
+  background: var(--menta);
+  border-radius: 12px;
+}
